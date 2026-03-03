@@ -22,8 +22,8 @@ class SuggestionForm extends Model
             ['name', 'string', 'min' => 2, 'max' => 50, 'tooShort' => 'Ім\'я занадто коротке.', 'tooLong' => 'Ім\'я занадто довге.'],
             ['email', 'email', 'message' => 'Введіть коректну email адресу'],
             [['book_title', 'book_author'], 'string', 'max' => 255, 'tooLong' => 'Рядок не може бути довшим за 255 символів'],
-            ['year', 'integer', 'message' => 'Рік має бути числом'],
-            ['year', 'safe']
+            ['book_year', 'integer', 'message' => 'Рік має бути числом'],
+            ['book_year', 'safe']
         ];
     }
 
