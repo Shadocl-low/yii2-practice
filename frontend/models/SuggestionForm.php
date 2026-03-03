@@ -4,6 +4,15 @@ namespace frontend\models;
 
 use yii\base\Model;
 
+/**
+ * This is the model class for suggestion form.
+ *
+ * @property string $name
+ * @property string $email
+ * @property string $book_title
+ * @property string $book_author
+ * @property int|null $book_year
+ */
 class SuggestionForm extends Model
 {
     public $name;
